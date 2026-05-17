@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "315312478971",
+    "project_id": "gramavaxi-fc129",
+    "storage_bucket": "gramavaxi-fc129.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:315312478971:android:db15a0cb2cea96ea536e5e",
+        "android_client_info": {
+          "package_name": "com.example.gramavaxi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeHpQkiDmVc1gU5JOcBHmkFWKQbDqdAsQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
